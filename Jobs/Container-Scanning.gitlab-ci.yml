@@ -35,7 +35,7 @@ container_scanning:
     # https://docs.gitlab.com/ee/user/application_security/container_scanning/#overriding-the-container-scanning-template
     # https://docs.gitlab.com/ee/user/application_security/container_scanning/#vulnerability-allowlisting
     GIT_STRATEGY: none
-  allow_failure: true
+  allow_failure: false
   artifacts:
     access: 'developer'
     reports:
